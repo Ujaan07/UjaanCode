@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ujaancode"
+version = "0.2.0"
+description = "UjaanCode local coding CLI powered by open Qwen models"
+requires-python = ">=3.9"
+readme = "README.md"
+
+[project.scripts]
+UjaanCode = "ujaancode_launcher:main"
+
+[tool.setuptools]
+py-modules = ["ujaancode_launcher"]
+include-package-data = false
