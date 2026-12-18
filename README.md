@@ -1,5 +1,7 @@
 # UjaanCode
 
+UjaanCode is a coding CLI that runs open-weight Qwen models locally.
+
 The Windows x64 Python launcher starts the real Codex CLI with a local llama.cpp server and Qwen2.5 Coder. Codex retains its own name in the interface. Install Python 3.12 with pip and Scripts on PATH, then open PowerShell in the folder containing the wheel.
 
 ```powershell
@@ -19,7 +21,7 @@ Build the wheel with `py -m pip wheel . --no-deps -w dist`. This project has not
 
 The original crimson frontend requires Node.js 18+. Its npm command can conflict with the Python launcher on Windows.
 
-## Run from a checkout
+### Run from a checkout
 
 ```powershell
 npm test
@@ -29,6 +31,5 @@ node bin/ujaancode.js .
 ```
 
 The first interactive launch downloads the selected model and llama.cpp runtime into `%USERPROFILE%\.ujaancode`. Model files are several gigabytes. Use `/mode ask` for read-only help, `/mode edit` for workspace edits, `/model` to show the active model, and `/quit` to exit. Shell commands require confirmation.
-
 
 Do not bundle downloaded weights or the llama.cpp executable. They are downloaded on the tester's machine. The current release is Windows CPU-only.
